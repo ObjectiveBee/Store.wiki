@@ -5,3 +5,6 @@ test message
     conn = remote('127.0.0.1', 1234)
     conn.recvline()
     conn.send('USER')
+    conn.recvuntil(' ', drop=True)
+    conn.recvline()
+    conn.close
