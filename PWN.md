@@ -1,5 +1,5 @@
 test message
 
-`from pwn import *`
+> from pwn import *
 
-`conn = remote('127.0.0.1', 1234)`
+> conn = remote('127.0.0.1', 1234)
