@@ -1,4 +1,5 @@
-test message
+<details><summary>CLICK ME</summary>
+<p>
 ```python
     from pwn import *
     
@@ -9,3 +10,5 @@ test message
     conn.recvline()
     conn.close
 ```
+</p>
+</details>
