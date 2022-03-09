@@ -3,6 +3,7 @@
 
 ```python
 print("hui")
+print("gay")
 ```
 
 </p>
