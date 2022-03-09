@@ -56,10 +56,10 @@ print("hui")
 - уничтожение;
 
 ## Перечень средств защиты информации
+- Kaspersky Internet Security
 - Falcon Gaze Secure Tower
 - Kaspersky DLP
 - Dallas LOCK
 - SecretNET
 - VIPnet
 - SNORT
-- #BRANDMAUER VINDOWS
