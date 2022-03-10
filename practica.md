@@ -1,4 +1,4 @@
-<details><summary>CLICK ME</summary>
+<details><summary>DON't CLICK ME</summary>
 <p>
 
 ```python
