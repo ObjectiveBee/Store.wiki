@@ -20,6 +20,8 @@ print("gay")
 
 ----
 # LINKS
+<details><summary>CLICK ME</summary>
+<p>
 1. https://www.dvfu.ru/upload/medialibrary/3f6/%D0%9F%D0%BE%D0%BB%D0%B8%D1%82%D0%B8%D0%BA%D0%B0%20%D0%BE%D0%B1%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B8%20%D0%BF%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D1%85%20%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85%20%D0%B2%20%D0%94%D0%92%D0%A4%D0%A3.pdf (Политика обработки персональных данных ДВФУ)
 2. https://www.dvfu.ru/sveden/document/ (Документы ДВФУ)
 3. https://data-sec.ru/laws/1119-personal-data-security/ (Постановление Правительства РФ
@@ -32,6 +34,9 @@ print("gay")
 7. http://dehack.ru/arts/texnicheskie_sredstva_zaschity_informatsii/ - охуенный сайт, ссылочку сохранить надо
 8. https://nashaucheba.ru/v5859/?cc=8 (Технические средства защиты информации)
 9. https://nashaucheba.ru/v5859/?cc=10 (ПОСТРОЕНИЕ СИСТЕМЫ ДОСТУПА НА ОБЪЕКТ. Методы идентификации, применяемые в системах управления доступом)
+
+</p>
+</details>
 -----
 # План мероприятий
 - аттестация помещений
